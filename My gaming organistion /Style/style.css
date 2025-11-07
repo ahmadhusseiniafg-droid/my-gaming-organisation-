@@ -1,0 +1,362 @@
+:root {
+--bg-dark: #0e0e0e;
+--bg-light: #1a1a1a;
+--text-light: #f1f1f1;
+--accent: #00b4ff;
+--accent-hover: #0090cc;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, sans-serif;
+    background: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+    }
+
+.container { 
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    }
+    
+.header {
+  background: url("bilder/g2.team.avif") center/cover no-repeat;
+  color: var(--text-light);
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+  border-bottom: 2px solid var(--accent);
+  position: relative;
+ 
+}
+
+
+.header-content {
+  background: rgba(0, 0, 0, 0.6);
+  display: inline-block;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+ 
+}
+
+.header-content h1 {
+  font-size: 2.2rem;
+  color: var(--accent);
+  margin: 0.5rem 0 0;
+  text-shadow: 0 0 10px rgba(0,180,255,0.7);
+}
+
+.logo-img {
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+}  
+
+
+.main-nav { 
+    background: #cce9ff;
+    display: flex;
+    justify-content: center;
+    border-top: 2px solid var(--accent);
+    border-bottom: 2px solid var(--accent);
+    } 
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+
+}
+
+.main-nav a {
+  
+  color: #00334d;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 1rem 1.5rem;
+  display: block;
+  transition: 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: var(--accent);
+
+}
+
+.dropdown {
+    position: relative;
+   }
+
+.submenu {
+  display: none !important;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #cce9ff;
+  border: 1px solid var(--accent);
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  padding: 0;
+  margin: 0;
+  min-width: 180px;
+  z-index: 10;
+} 
+
+.submenu li a {
+    padding: 0.8rem 1rem;
+    display: block;
+    color: #00334d;
+    font-weight: bold;
+    text-decoration: none;
+   } 
+
+.submenu li a:hover {
+    background: var(--accent);
+    color: #fff;
+
+} 
+
+.dropdown:hover .submenu {
+  display: block !important;
+}
+
+
+.hero img {
+    width: 800px;
+    border-radius: 10px;
+     } 
+
+.hero-text {
+    margin-top: 1rem;
+  } 
+  
+.grid { 
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+     } 
+
+.card { 
+    background: var(--bg-light);
+    padding: 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+} 
+
+.card:hover { 
+  transform: translateY(-5px);
+ }
+
+
+.btn { 
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    margin-top: 0.5rem;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+     } 
+
+.btn:hover { 
+    background: var(--accent-hover);
+   } 
+   
+form { 
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    background: var(--bg-light);
+    padding: 1.5rem;
+    border-radius: 10px;
+      } 
+
+input, select, textarea { 
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: none;
+    background: #222;
+    color: white;
+  }
+.payment-form {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #f6d6d6;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.payment-form h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.payment-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.payment-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #f6f4f4;
+    box-sizing: border-box;
+}
+
+.card-details {
+    display: flex;
+    gap: 10px;
+}
+
+.card-details div {
+    flex: 1;
+}
+
+.payment-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #1e90ff;
+    color: rgb(249, 248, 248);
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.payment-form button:hover {
+    background-color: #0f70d1;
+}
+
+fieldset  { 
+    border: 1px solid #333;
+    padding: 1rem;
+ }
+ 
+ legend { 
+    color: var(--accent);
+ }
+
+ .footer { 
+    background: var(--bg-light);
+    padding: 1rem 0;
+    text-align: center;
+    border-top: 2px solid var(--accent);
+    margin-top: 2rem;
+   }
+
+   .product-nav { 
+    background: var(--bg-light);
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+     }
+    
+    .product-nav ul { 
+      list-style: none;
+      padding: 0;
+      }
+    
+    .product-nav li { 
+      margin-bottom: 0.5rem;
+         }
+
+    .product-nav a { 
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: bold;
+       }
+
+   body.rapport-page {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0d0d0d;
+    color: #0e0e0e;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    }
+
+
+.rapport-header {
+  background: linear-gradient(90deg, #111, #222);
+  color: #00bfff;
+  text-emphasis: none;
+  padding: 1.5rem;
+  border-bottom: 0.3rem;
+   }
+
+  .rapport-header h1 {
+    margin-bottom: 0.3rem;
+     }
+
+     .rapport-main {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: #1a1a1a;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+      }
+
+      .rapprt-main h1,
+      .rapport-main h2, 
+      .rapport-main h3 {
+        color: #00bfff;
+        }
+
+        .rapport-main code {
+          background-color: #222;
+          padding: 2px 5px;
+          border-radius: 4px;
+          color: #00ffcc;
+           }
+
+      .rapport-section {
+        margin-bottom: 2rem;
+        border-bottom: 1px solid #333;
+        padding-bottom: 1.5rem;
+         }
+
+         .rapport-footer {
+          text-align: center;
+          padding: 1rem;
+          background-color: #111;
+          color: #aaa;
+          font-size: 0.9rem;
+          border-top: 2px solid #00bfff;
+       }
+    .rapport-footer a  {
+color: #00bfff;
+text-decoration: none;
+ }
+
+ .rapport-footer a:hover {
+text-decoration: underline;
+ }
+
+
+   @media (max-width: 768px) {
+.main-nav ul { 
+  flex-direction: column;
+   }
+
+   .hero img { 
+    max-width: 100%;
+     }
+     .header-content{  
+      padding: 1rem;
+     }
+     .card {  
+      padding: 1rem 0.5rem;
+       }
+     }
+

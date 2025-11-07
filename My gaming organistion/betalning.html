@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Betalning - Sweden Esport Pro Shop</title>
+        <link rel="stylesheet" href="Style/style.css">
+
+    </head>
+
+
+   <body>
+<header class="header">
+  <div class="header-content">
+    <img src="bilder/g2.team.avif" alt="Sweden Esport Logo" class="logo-img">
+    <h1>Sweden Esport Pro Shop</h1>
+    </div>
+
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Nyheter</a></li>
+      <li><a href="produkter.html">Produkter</a></li>
+
+      <li class="dropdown">
+        <a href="betalning.html" class="active">Betalning</a>
+        <ul class="submenu">
+          <li><a href="retur.html">Retur & villkor</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href ="rapport.html">Rapport</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+    <h2>Betalningsalternativ</h2>
+    <p>Vi erbjuder flera säkra Betalningsalternativ för att göra ditt köp enkelt och tryggt:</p>
+
+    <ul>
+        <li><strong>Kortbetalning:</strong> Vi accepterar VISA, Mastercard och American Express.</li>
+        <li><strong>Swish:</strong> Snabb och enkel betalning via din mobil.</li>
+        <li><strong>Klarna:</strong> Betala direkt, senare eller dela upp din betalning.</li>
+        <li><strong>PayPal:</strong> Betala säkert utan att dela dina kortuppgifter.</li>
+    </ul>
+
+    <h3>Säkerhet</h3>
+    <p>Alla betalninginformation krypteras med SSL och vi samarbetar endast med säkra och godkända betalningsleverantörer.</p>
+    <form class="payment-form">
+        <h3>Fyll i dina betalningsuppgifter</h3>
+
+        <label for="name">Fullständigt namn</label>
+        <input type="text" id="name" name="name" placeholder="Ex: Anna Andersson">
+
+        <label for="email">E-postadress</label>
+        <input type="email" id="email" name="email" placeholder="Ex: anna@mail.com">
+
+        <label for="cardnumber">Kortnummer</label>
+        <input type="text" id="cardnumber" name="cardnumber" placeholder="1234 5678 9012 3456">
+
+        <div class="card-details">
+            <div>
+                <label for="expiry">Utgångsdatum</label>
+                <input type="text" id="expiry" name="expiry" placeholder="MM/ÅÅ">
+            </div>
+            <div>
+                <label for="cvv">CVV</label>
+                <input type="text" id="cvv" name="cvv" placeholder="123">
+            </div>
+        </div>
+
+        <button type="submit">Betala</button>
+    </form>
+
+    </main>
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2025 Swedens Pro Esport Shop</p>
+     </div>
+</footer>
+</body>
+</html>

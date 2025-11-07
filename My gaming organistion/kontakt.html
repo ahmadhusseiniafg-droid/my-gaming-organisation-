@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kontakt - Sweden Esport Pro Shop</title>
+        <link rel="stylesheet" href="Style/style.css">
+</head>
+
+<body>
+<header class="header">
+  <div class="header-content">
+    <img src="bilder/g2.team.avif" alt="Sweden Esport Logo" class="logo-img">
+    <h1>Sweden Esport Pro Shop</h1>
+  </div>
+
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html" class="active">Nyheter</a></li>
+      <li><a href="produkter.html">Produkter</a></li>
+
+      <li class="dropdown">
+        <a href="betalning.html">Betalning</a>
+        <ul class="submenu">
+          <li><a href="retur.html">Retur & villkor</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href ="rapport.html">Rapport</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+
+<main class="contact-form">
+  <h3>Kontaktformulär</h3>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="email" required>
+
+    <label for="email">E-post</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="subject">Ämne</label>
+    <select id="subject" name="subject">
+        <option>Beställning</option>
+        <option>Retur & villkor</option>
+        <option>Teknisk support</option>
+    </select>
+
+
+    <label for="message">Meddelande:</label>
+    <textarea id="message" name="message" rows="5"></textarea>
+ <fieldset>
+    <legend>Hur vill du bli kontaktad?</legend>
+    <label><input type="radio" name="contact" value="email" checked> E-post</label>
+    <label><input type="radio" name="contact" value="telefon"> Telefon</label>
+</fieldset>
+
+<label><input type="checkbox" required> Jag godkänner att mina uppgifter sparas</label>
+<button type="submit" class="btn">Skicka</button>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2025 Swedens pro esport shop</p>
+    </div>
+</footer>
+</body>
+    
+</html>
